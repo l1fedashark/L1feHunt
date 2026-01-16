@@ -1,0 +1,9 @@
+name: L1feHunt
+version: '1.0'
+main: org.l1fe.l1feHunt.Main
+api-version: '1.21'
+authors: [ L1fe ]
+commands:
+  hunt:
+    description: 'Get a compass and choose who you want to hunt'
+    aliases: [track, tracker]
